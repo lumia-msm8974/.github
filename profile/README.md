@@ -8,8 +8,15 @@ through BootShim and lk1st.
 
 | Phone | Codename | Status |
 |---|---|---|
-| Nokia Lumia 1520 | `bandit` | LineageOS 18.1 bring-up: builds, not booted yet |
-| Nokia Lumia 930 | `martini` | in preparation (RM-1045): kernel, lk1st and device tree build; no phone tested yet |
+| Nokia Lumia 1520 | `bandit` | LineageOS 18.1 (Android 11), experimental releases, tested on an RM-937. Not working yet: microphone during calls, GPS |
+| Nokia Lumia 930 | `martini` | LineageOS 18.1 (Android 11), first test build, tested on an RM-1045. Calls not tested yet; no GPS fix yet |
+
+## Downloads
+
+- Lumia 1520: [ROM and TWRP releases](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases)
+- Lumia 930: [ROM and TWRP releases](https://github.com/lumia-msm8974/android_device_nokia_martini/releases)
+- [Installer](https://github.com/lumia-msm8974/bandit-installer/releases/latest) for Windows and Linux (unlock the phone with WPinternals first)
+- Telegram channel: [Android Port Nokia 1520/930](https://t.me/Android_Port_Nokia_1520_930)
 
 ## Repositories
 
@@ -17,13 +24,15 @@ through BootShim and lk1st.
 |---|---|
 | [android_device_nokia_bandit](https://github.com/lumia-msm8974/android_device_nokia_bandit) | Lumia 1520 device tree, LineageOS 18.1; ROM and TWRP releases |
 | [android_vendor_nokia_bandit](https://github.com/lumia-msm8974/android_vendor_nokia_bandit) | Lumia 1520 vendor files |
-| [android_device_nokia_martini](https://github.com/lumia-msm8974/android_device_nokia_martini) | Lumia 930 device tree, LineageOS 18.1 (in preparation) |
-| [android_vendor_nokia_martini](https://github.com/lumia-msm8974/android_vendor_nokia_martini) | Lumia 930 vendor files (in preparation) |
+| [android_device_nokia_martini](https://github.com/lumia-msm8974/android_device_nokia_martini) | Lumia 930 device tree, LineageOS 18.1; ROM and TWRP releases |
+| [android_vendor_nokia_martini](https://github.com/lumia-msm8974/android_vendor_nokia_martini) | Lumia 930 vendor files |
+| [android_device_oppo_msm8974-common](https://github.com/lumia-msm8974/android_device_oppo_msm8974-common) | MSM8974 common tree shared by both phones (branch `lineage-18.1-lumia`) |
 | [android_kernel_nokia_msm8974](https://github.com/lumia-msm8974/android_kernel_nokia_msm8974) | Kernel 3.4 for the MSM8974 Lumias, based on LineageOS `android_kernel_oppo_msm8974` (branches `lineage-18.1-bandit`, `lineage-18.1-martini`) |
+| [android_packages_apps_LumiaParts](https://github.com/lumia-msm8974/android_packages_apps_LumiaParts) | Device settings: performance profiles, double tap to wake, capacitive keys |
 | [lk2nd](https://github.com/lumia-msm8974/lk2nd) | lk2nd with lk1st support for the Lumias (branches `bandit` and `martini`) |
 | [bandit-manifests](https://github.com/lumia-msm8974/bandit-manifests) | Local manifests to build Android for the Lumia 1520 |
 | [martini-manifests](https://github.com/lumia-msm8974/martini-manifests) | Local manifests to build Android for the Lumia 930 |
-| [bandit-installer](https://github.com/lumia-msm8974/bandit-installer) | Installer for Windows and Linux, Lumia 1520 and 930: partitions, boot chain, ROM |
+| [bandit-installer](https://github.com/lumia-msm8974/bandit-installer) | Installer for Windows and Linux, Lumia 1520 and 930: backup, boot chain, partitions, ROM |
 
 ## Credits
 
