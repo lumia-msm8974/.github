@@ -8,8 +8,8 @@ through BootShim and lk1st.
 
 | Phone | Codename | Status |
 |---|---|---|
-| Nokia Lumia 1520 | `bandit` | LineageOS 18.1 (Android 11), test builds, tested on an RM-937. Latest build 2026-11-26. Not working yet: GPS fix (not tried outdoors on a 1520 yet), deep sleep. Microphone in calls needs a new test |
-| Nokia Lumia 930 | `martini` | LineageOS 18.1 (Android 11), test builds, tested on an RM-1045. Latest build 2026-11-26. Calls with earpiece and microphone and GPS with a satellite fix work. Not working yet: VoLTE, deep sleep |
+| Nokia Lumia 1520 | `bandit` | LineageOS 18.1 (Android 11), tested on an RM-937. Latest build 2026-12-04. Calls, SMS, LTE data and GPS with a satellite fix work; in calls the other side hears the voice a little low. Not working yet: deep sleep |
+| Nokia Lumia 930 | `martini` | LineageOS 18.1 (Android 11), tested on an RM-1045. Latest build 2026-12-04. Calls with earpiece and microphone, SMS, LTE data and GPS with a satellite fix work. Not working yet: VoLTE, deep sleep |
 
 Status, install guide and known issues of each phone: [Lumia 1520](https://giannoccarol.github.io/roms/lumia-1520/), [Lumia 930](https://giannoccarol.github.io/roms/lumia-930/).
 
