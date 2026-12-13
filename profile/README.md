@@ -95,7 +95,7 @@ This work stands on other people's work; each repository lists what it uses in d
 
 - [LineageOS](https://github.com/LineageOS) and [TheMuppets](https://github.com/TheMuppets): the msm8974 kernel, the OnePlus One (bacon) and msm8974-common trees and blobs this port starts from, and the legacy NXP NFC stack.
 - KorelisLabs, [lumia-1520-mainline](https://github.com/KorelisLabs/lumia-1520-mainline): boot chain, hardware map and TrustZone findings for the 1520.
-- Markynose (Mark Buchok), [lumia930-linux](https://github.com/Markynose/lumia930-linux): SMP through the stock UEFI parking mailboxes on the MSM8974 Lumias, which the power collapse also uses to resume, and the Lumia 930 hardware map and BootShim → lk1st chain.
+- Markynose (Mark Buchok), lumia930-linux (the repository is no longer online): SMP through the stock UEFI parking mailboxes on the MSM8974 Lumias, which the power collapse also uses to resume, and the Lumia 930 hardware map and BootShim → lk1st chain.
 - zh / hao (2314372037), [android_device_nokia_martini](https://github.com/2314372037/android_device_nokia_martini) and [android_kernel_nokia_martini](https://github.com/2314372037/android_kernel_nokia_martini): the first Android (LineageOS 17.1) booting on the Lumia 930; panel, speaker and vibrator wiring.
 - Mainline4Lumia (Dominduchami), [lk2nd `martini-support`](https://github.com/Mainline4Lumia/lk2nd/tree/martini-support), and Android4Lumia (J0SH1X, sonic011gamer), [android_kernel_nokia_martini](https://github.com/Android4Lumia/android_kernel_nokia_martini): Lumia 930 lk and kernel work.
 - sonic011gamer, Lumia-Drivers: the Windows driver packages the 930 firmware and Sensor Core settings come from.
