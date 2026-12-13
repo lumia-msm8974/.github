@@ -1,41 +1,93 @@
-# lumia-msm8974
+# Android for the Nokia Lumia 1520 and 930
 
-Android (LineageOS) for the Nokia Lumia phones built on the Qualcomm MSM8974 (Snapdragon 800).
-These phones have no Android bootloader: Android starts from the Windows Phone boot manager
-through BootShim and lk1st.
+Unofficial LineageOS 18.1 (Android 11) for the two Nokia Lumia phones built on the Qualcomm Snapdragon 800
+(MSM8974). These phones have no Android bootloader: Android starts from the Windows Phone boot manager through
+BootShim and lk1st, and an installer for Windows and Linux sets the whole chain up.
 
-## Devices
-
-| Phone | Codename | Status |
+| | Lumia 1520 (`bandit`) | Lumia 930 (`martini`) |
 |---|---|---|
-| Nokia Lumia 1520 | `bandit` | LineageOS 18.1 (Android 11), tested on an RM-937. Latest build 2026-12-04. Calls, SMS, LTE data and GPS with a satellite fix work; in calls the other side hears the voice a little low. Not working yet: deep sleep |
-| Nokia Lumia 930 | `martini` | LineageOS 18.1 (Android 11), tested on an RM-1045. Latest build 2026-12-04. Calls with earpiece and microphone, SMS, LTE data and GPS with a satellite fix work. Not working yet: VoLTE, deep sleep |
+| Latest build | [2026-12-04](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/latest) | [2026-12-04](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/latest) |
+| Status, guide and known issues | [giannoccarol.github.io/roms/lumia-1520](https://giannoccarol.github.io/roms/lumia-1520/) | [giannoccarol.github.io/roms/lumia-930](https://giannoccarol.github.io/roms/lumia-930/) |
+| Tested on | RM-937 | RM-1045 |
+| TWRP | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/tag/twrp-bandit-20261212) | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/tag/twrp-martini-20261212) |
+| Updates from the phone | from build 2026-11-25 | from build 2026-11-26 |
 
-Status, install guide and known issues of each phone: [Lumia 1520](https://giannoccarol.github.io/roms/lumia-1520/), [Lumia 930](https://giannoccarol.github.io/roms/lumia-930/).
+- **Installer:** [bandit-installer 0.3.5](https://github.com/lumia-msm8974/bandit-installer/releases/latest), for both
+  phones, with its [guide](https://github.com/lumia-msm8974/bandit-installer/blob/main/docs/GUIDE.md)
+  ([italiano](https://github.com/lumia-msm8974/bandit-installer/blob/main/docs/GUIDA.md)).
+- **Telegram:** [Android Port Nokia 1520/930](https://t.me/Android_Port_Nokia_1520_930), for news, questions and
+  reports.
 
-## Downloads
+The builds are experimental: userdebug, test keys, SELinux permissive, security patch of February 2024.
 
-- Lumia 1520: [ROM and TWRP releases](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases)
-- Lumia 930: [ROM and TWRP releases](https://github.com/lumia-msm8974/android_device_nokia_martini/releases)
-- [Installer](https://github.com/lumia-msm8974/bandit-installer/releases/latest) for Windows and Linux (unlock the phone with WPinternals first)
-- Updates without a PC: *Settings > System > Updater*, from build 2026-11-25 on the 1520 and 2026-11-26 on the 930. Older builds update with TWRP sideload, no wipe.
-- Telegram channel: [Android Port Nokia 1520/930](https://t.me/Android_Port_Nokia_1520_930)
+## What works
+
+On both phones, with the build of 2026-12-04:
+
+- boot through the UEFI, BootShim and lk1st, with a fastboot menu on the screen;
+- display, touch and double tap to wake, all four CPU cores;
+- Wi-Fi, Bluetooth, NFC;
+- SIM, LTE data, SMS, calls with the earpiece and the microphone (on the 1520 the other side hears the voice a
+  little low);
+- rear and front cameras, photos and video, autofocus and LED flash; rear video in 4K at 30 fps and 1080p at
+  60 fps;
+- video playback with hardware decoding;
+- GPS with a satellite fix;
+- accelerometer, gyroscope, magnetometer, light and proximity sensors;
+- loudspeaker, charging (also Qi wireless), ADB;
+- updates from *Settings > System > Updater*, with no PC.
+
+Also on the Lumia 1520: the capacitive keys with their backlight, the camera button, headset jack detection,
+microSD (also as adoptable storage) and the performance profiles of the Lumia settings app. Also on the Lumia 930:
+vibration, and the Arco camera app in the ROM.
+
+## Not working yet
+
+- Deep sleep, on both: the CPU powers down between wakeups, but standby still drains the battery faster than on
+  Windows.
+- Lumia 1520: the voice in videos is low and noisy.
+- Lumia 930: VoLTE; a SIM inserted with the phone on is read only after a restart.
+
+The page of each phone has the full list, with what still waits for reports from other phones and models.
+
+## Install
+
+The install **erases Windows and everything on the phone**. Going back needs a Windows FFU image.
+
+1. Unlock the bootloader with [WPinternals](https://github.com/ReneLergner/WPinternals) (Windows only).
+2. Download the [installer](https://github.com/lumia-msm8974/bandit-installer/releases/latest) and put the ROM zip
+   of your phone with its `SHA256SUMS` in the `rom` folder. The installer downloads TWRP by itself and starts it
+   in RAM.
+3. Follow the [guide](https://github.com/lumia-msm8974/bandit-installer/blob/main/docs/GUIDE.md): backup, boot
+   chain, Android partitions, ROM. On the Lumia 930 the steps are run one at a time from the advanced tools.
+
+Later builds install from the phone with the Updater. Builds older than 2026-11-25 (1520) or 2026-11-26 (930)
+update with TWRP sideload, no wipe.
+
+**If the phone stays on the battery screen** after a restart with the cable connected: unplug the cable and press
+only the power key. It happened with a nearly full battery on builds before 2026-12-04 and with TWRP images before
+3.7.0_9-2; update both.
 
 ## Repositories
 
 | Repository | What it is |
 |---|---|
-| [android_device_nokia_bandit](https://github.com/lumia-msm8974/android_device_nokia_bandit) | Lumia 1520 device tree, LineageOS 18.1; ROM and TWRP releases |
-| [android_vendor_nokia_bandit](https://github.com/lumia-msm8974/android_vendor_nokia_bandit) | Lumia 1520 vendor files |
-| [android_device_nokia_martini](https://github.com/lumia-msm8974/android_device_nokia_martini) | Lumia 930 device tree, LineageOS 18.1; ROM and TWRP releases |
-| [android_vendor_nokia_martini](https://github.com/lumia-msm8974/android_vendor_nokia_martini) | Lumia 930 vendor files |
+| [android_device_nokia_bandit](https://github.com/lumia-msm8974/android_device_nokia_bandit) | Lumia 1520 device tree (`lineage-18.1`) and TWRP tree (`twrp-9.0`); ROM and TWRP releases |
+| [android_device_nokia_martini](https://github.com/lumia-msm8974/android_device_nokia_martini) | Lumia 930 device tree (`lineage-18.1`) and TWRP tree (`twrp-9.0`); ROM and TWRP releases |
+| [android_vendor_nokia_bandit](https://github.com/lumia-msm8974/android_vendor_nokia_bandit) | Lumia 1520 vendor tree |
+| [android_vendor_nokia_martini](https://github.com/lumia-msm8974/android_vendor_nokia_martini) | Lumia 930 vendor tree |
 | [android_device_oppo_msm8974-common](https://github.com/lumia-msm8974/android_device_oppo_msm8974-common) | MSM8974 common tree shared by both phones (branch `lineage-18.1-lumia`) |
-| [android_kernel_nokia_msm8974](https://github.com/lumia-msm8974/android_kernel_nokia_msm8974) | Kernel 3.4 for the MSM8974 Lumias, based on LineageOS `android_kernel_oppo_msm8974` (branches `lineage-18.1-bandit`, `lineage-18.1-martini`) |
+| [android_kernel_nokia_msm8974](https://github.com/lumia-msm8974/android_kernel_nokia_msm8974) | Kernel 3.4 for both phones, based on LineageOS `android_kernel_oppo_msm8974` (branches `lineage-18.1-bandit`, `lineage-18.1-martini`) |
 | [android_packages_apps_LumiaParts](https://github.com/lumia-msm8974/android_packages_apps_LumiaParts) | Device settings: performance profiles, double tap to wake, capacitive keys |
-| [lk2nd](https://github.com/lumia-msm8974/lk2nd) | lk2nd with lk1st support for the Lumias (branches `bandit` and `martini`) |
-| [bandit-manifests](https://github.com/lumia-msm8974/bandit-manifests) | Local manifests to build Android for the Lumia 1520, with the framework, Wi-Fi, Updater and Camera2 patches |
-| [martini-manifests](https://github.com/lumia-msm8974/martini-manifests) | Local manifests to build Android for the Lumia 930, with the same patches |
-| [bandit-installer](https://github.com/lumia-msm8974/bandit-installer) | Installer for Windows and Linux, Lumia 1520 and 930: backup, boot chain, partitions, ROM |
+| [lk2nd](https://github.com/lumia-msm8974/lk2nd) | lk2nd with lk1st for the two Lumias (branches `bandit` and `martini`) |
+| [bandit-manifests](https://github.com/lumia-msm8974/bandit-manifests) | Local manifest to build Android for the Lumia 1520, with the framework, Wi-Fi, Updater and Camera2 patches |
+| [martini-manifests](https://github.com/lumia-msm8974/martini-manifests) | Local manifest to build Android for the Lumia 930, with the same patches |
+| [bandit-installer](https://github.com/lumia-msm8974/bandit-installer) | Installer for Windows and Linux, for both phones: backup, boot chain, partitions, ROM |
+
+To build from source, start from the manifests repository of your phone: its README has the `repo` commands.
+
+Maintained by [Lorenzo Giannoccaro](https://github.com/giannoccarol). The Lumia 950 XL port (Android 16) lives
+on [its own page](https://giannoccarol.github.io/roms/lumia-950-xl/).
 
 ## Credits
 
