@@ -6,7 +6,7 @@ BootShim and lk1st, and an installer for Windows and Linux sets the whole chain 
 
 | | Lumia 1520 (`bandit`) | Lumia 930 (`martini`) |
 |---|---|---|
-| Latest build | [2026-12-04](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/latest) | [2026-12-04](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/latest) |
+| Latest build | [2026-12-25](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/latest) | [2026-12-25](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/latest) |
 | Status, guide and known issues | [giannoccarol.github.io/roms/lumia-1520](https://giannoccarol.github.io/roms/lumia-1520/) | [giannoccarol.github.io/roms/lumia-930](https://giannoccarol.github.io/roms/lumia-930/) |
 | Tested on | RM-937 | RM-1045 |
 | TWRP | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/tag/twrp-bandit-20261212) | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/tag/twrp-martini-20261212) |
@@ -105,6 +105,7 @@ This work stands on other people's work; each repository lists what it uses in d
 - René Lergner (HeathCliff), [WPinternals](https://github.com/ReneLergner/WPinternals); AkariRiku and joaozittoo: the RM-1085 donor files; WOA-Project and the Legacy Portable Computing Wiki: unlock guides.
 - Pierre-Hugues Husson (phhusson) and krazey: the open-source IMS stack, with parts by amikhasenko, ewan-xu (AEC3), Langsdorff and TrebleDroid.
 - libqmi (freedesktop.org): the QMI definitions used to check the radio requests.
+- Dávid Balatoni ([balcsida](https://github.com/balcsida)): VoLTE work on the 930, and the binder, swap and charger changes from his LineageOS 23.2 port. Tim Chen, Linux [`d23da150a37c`](https://github.com/torvalds/linux/commit/d23da150a37c): counting the reclaimable objects of the filesystems without locks.
 - NXP (Sylvain Fonteneau): the Android PN544 kernel driver. The mainline Linux authors of the tsl2772, ak8974 and TAS2552 drivers, used as references; STMicroelectronics: the lis3dh_acc driver used as a model.
 - TeamWin, [TWRP](https://twrp.me).
 - [Android4Lumia950](https://github.com/Android4Lumia950) (djokcho, EpicLPer, j0sh1x, sonic011gamer and the community): the Lumia 950/950 XL Android port and installer this project follows, and the 950 XL work reused here (modem bring-up, UIM bootstrap).
