@@ -6,7 +6,7 @@ BootShim and lk1st, and an installer for Windows and Linux sets the whole chain 
 
 | | Lumia 1520 (`bandit`) | Lumia 930 (`martini`) |
 |---|---|---|
-| Latest build | [2026-12-25](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/latest) | [2026-12-25](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/latest) |
+| Latest build | [2026-12-28](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/latest) | [2026-12-28](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/latest) |
 | Status, guide and known issues | [giannoccarol.github.io/roms/lumia-1520](https://giannoccarol.github.io/roms/lumia-1520/) | [giannoccarol.github.io/roms/lumia-930](https://giannoccarol.github.io/roms/lumia-930/) |
 | Tested on | RM-937 | RM-1045 |
 | TWRP | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/tag/twrp-bandit-20261212) | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/tag/twrp-martini-20261212) |
@@ -18,7 +18,7 @@ BootShim and lk1st, and an installer for Windows and Linux sets the whole chain 
 - **Telegram:** [Android Port Nokia 1520/930](https://t.me/Android_Port_Nokia_1520_930), for news, questions and
   reports.
 
-The builds are experimental: userdebug, test keys, SELinux permissive, security patch of February 2024.
+The builds are experimental: userdebug, SELinux enforcing, apps signed with private keys, security patch of February 2024.
 
 ## What works
 
@@ -80,7 +80,7 @@ only the power key. It happened with a nearly full battery on builds before 2026
 | [android_kernel_nokia_msm8974](https://github.com/lumia-msm8974/android_kernel_nokia_msm8974) | Kernel 3.4 for both phones, based on LineageOS `android_kernel_oppo_msm8974` (branches `lineage-18.1-bandit`, `lineage-18.1-martini`) |
 | [android_packages_apps_LumiaParts](https://github.com/lumia-msm8974/android_packages_apps_LumiaParts) | Device settings: performance profiles, double tap to wake, capacitive keys |
 | [lk2nd](https://github.com/lumia-msm8974/lk2nd) | lk2nd with lk1st for the two Lumias (branches `bandit` and `martini`) |
-| [bandit-manifests](https://github.com/lumia-msm8974/bandit-manifests) | Local manifest to build Android for the Lumia 1520, with the framework, Wi-Fi, Updater and Camera2 patches |
+| [bandit-manifests](https://github.com/lumia-msm8974/bandit-manifests) | Local manifest to build Android for the Lumia 1520, with the framework, Wi-Fi, build, Updater and Camera2 patches |
 | [martini-manifests](https://github.com/lumia-msm8974/martini-manifests) | Local manifest to build Android for the Lumia 930, with the same patches |
 | [bandit-installer](https://github.com/lumia-msm8974/bandit-installer) | Installer for Windows and Linux, for both phones: backup, boot chain, partitions, ROM |
 
