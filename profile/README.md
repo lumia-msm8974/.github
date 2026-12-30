@@ -6,7 +6,7 @@ BootShim and lk1st, and an installer for Windows and Linux sets the whole chain 
 
 | | Lumia 1520 (`bandit`) | Lumia 930 (`martini`) |
 |---|---|---|
-| Latest build | [2026-12-28](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/latest) | [2026-12-28](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/latest) |
+| Latest build | [2026-12-30](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/latest) | [2026-12-30](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/latest) |
 | Status, guide and known issues | [giannoccarol.github.io/roms/lumia-1520](https://giannoccarol.github.io/roms/lumia-1520/) | [giannoccarol.github.io/roms/lumia-930](https://giannoccarol.github.io/roms/lumia-930/) |
 | Tested on | RM-937 | RM-1045 |
 | TWRP | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_bandit/releases/tag/twrp-bandit-20261212) | [3.7.0_9-2](https://github.com/lumia-msm8974/android_device_nokia_martini/releases/tag/twrp-martini-20261212) |
